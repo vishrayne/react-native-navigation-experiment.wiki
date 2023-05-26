@@ -1,9 +1,9 @@
 ## Table of Contents
 
 - [[Home]]
-- [Getting Started](home.md)
+- [Getting Started](home)
 
 ## Architecture
 
 - [[Second Page]]
-  - [Sub section](second-page.md)
+  - [Sub section](second-page)
